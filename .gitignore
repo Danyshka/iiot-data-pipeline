@@ -1,0 +1,15 @@
+# Python мусор
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Секреты и конфиги
+secrets.py
+*.key
+*.pem
+
+# Файлы IDE и ОС
+.vscode/
+.idea/
+Thumbs.db
