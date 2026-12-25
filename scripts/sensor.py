@@ -13,7 +13,7 @@ client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
 client.connect(broker, port)
 
 
-print("Датчик запущен. Отправление данных...")
+print("Sensor simulator started. Publishing data...")
 
 
 try:
@@ -24,9 +24,9 @@ try:
         payload = json.dumps(data)
         client.publish(topic, payload)
 
-        print(f'Отправленно в {topic}: {payload}')
+        print(f"Published to {topic}: {payload}")
         time.sleep(2)
 
 except KeyboardInterrupt:
-    print("Датчик остановлен")
+    print("\nSensor stopped.")
     client.disconnect()

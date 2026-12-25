@@ -5,7 +5,7 @@ topic = "factory/line1/sensor1"
 
 
 def on_message(client, userdata, msg):
-    print(f'Получено из {msg.topic}: {msg.payload.decode()}')
+    print(f"Received from {msg.topic}: {msg.payload.decode()}")
 
 
 client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
@@ -14,6 +14,6 @@ client.connect(broker, port)
 
 
 client.subscribe(topic)
-print(f"Слушаем топик {topic}...")
+print(f"Listening to topic {topic}...")
 
 client.loop_forever()
