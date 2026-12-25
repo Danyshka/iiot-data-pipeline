@@ -27,7 +27,8 @@ Python Sensor-Simulator -> MQTT-Broker (Eclipse Mosquitto) -> Python Consumer ->
 4. Python-Abhängigkeiten installieren:
    ```bash
    pip install paho-mqtt influxdb-client python-dotenv
-5. Sensor und DB-Writer starten:
+5. Sensor und DB-Writer starten (in zwei separaten Terminals):
+   ```bash
    python scripts/sensor.py
    python scripts/db_writer.py
 6. Grafana öffnen: 
